@@ -141,7 +141,7 @@ export const letterConfig = {
 
   /** Parte 5: Cierre pensado para dársela el día que se ven, sin presión */
   closing: {
-    title: "Gracias por salir a un café o simplemente a platicar un poco",
+    title: "Gracias por verme hoy, sin prisas",
     body: [
       "Gracias por aceptar vernos hoy para salir a un café o simplemente a platicar un poco. Valoro muchísimo que todavía nos des este espacio tranquilos.",
       "Sé que sientes que las cosas ya no son lo mismo, y lo entiendo. No quiero tapar eso ni convencerte a la fuerza: lo que más quiero es escucharte de verdad y hablar con honestidad sobre si podemos cambiar lo que falló y cómo haríamos las cosas distinto si decidimos intentarlo otra vez.",
