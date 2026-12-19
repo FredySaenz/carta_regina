@@ -55,7 +55,8 @@ export const letterConfig = {
         id: "picnic-1",
         src: "/media/recuerdo-2026-08-24.jpg",
         dateOrPlace: "24 de agosto · Picnic",
-        caption: "Esa tarde contigo, entre pétalos, comida rica y risa tranquila.",
+        caption:
+          "Esa tarde contigo, entre pétalos, comida rica y risa tranquila.",
       },
       {
         id: "picnic-brindis",
@@ -143,7 +144,7 @@ export const letterConfig = {
   closing: {
     title: "Gracias por verme hoy, sin prisas",
     body: [
-      "Gracias por aceptar vernos hoy para salir a un café o simplemente a platicar un poco. Valoro muchísimo que todavía nos des este espacio tranquilos.",
+      "Gracias por aceptar vernos hoy para salir a un café o simplemente a platicar un poco. Valoro muchísimo que todavía nos demos este espacio tranquilos.",
       "Sé que sientes que las cosas ya no son lo mismo, y lo entiendo. No quiero tapar eso ni convencerte a la fuerza: lo que más quiero es escucharte de verdad y hablar con honestidad sobre si podemos cambiar lo que falló y cómo haríamos las cosas distinto si decidimos intentarlo otra vez.",
       "No tienes que darme una respuesta hoy ni sentir presión por elegir. Con haber podido mirarte, platicar en paz y que sepas cuánto te quiero y lo dispuesto que estoy a mejorar, me quedo tranquilo.",
     ],
