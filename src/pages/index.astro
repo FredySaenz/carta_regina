@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { CartaExperience } from '../components/CartaExperience';
+import { letterConfig } from '../data/letterConfig';
+---
+
+<Layout
+  title={`Para ${letterConfig.herName} · Una carta sin prisas`}
+  description="Escrito desde el corazón, sin presiones."
+>
+  <CartaExperience client:load />
+</Layout>

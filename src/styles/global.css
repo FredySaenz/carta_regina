@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", Georgia, serif;
+  --font-hand: "Caveat", cursive;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-desk: #141118;
+  --color-paper: #faf4ea;
+  --color-paper-warm: #f3eadc;
+  --color-ink: #272024;
+  --color-ink-soft: #574c52;
+  --color-wine: #9d3240;
+  --color-wine-soft: #b84a58;
+  --color-gold: #c7934d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-desk);
+    color: var(--color-ink);
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background:
+      radial-gradient(circle at 50% 18%, rgba(199, 147, 77, 0.14), transparent 55%),
+      radial-gradient(circle at 20% 80%, rgba(157, 50, 64, 0.1), transparent 50%),
+      #141118;
+  }
+
+  ::selection {
+    background-color: rgba(157, 50, 64, 0.2);
+    color: #272024;
+  }
+}
+
+/* Subtle organic paper texture */
+.paper-sheet {
+  background-color: #faf4ea;
+  background-image:
+    radial-gradient(rgba(39, 32, 36, 0.035) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(240, 229, 212, 0.35) 100%);
+  background-size: 24px 24px, 100% 100%;
+  box-shadow:
+    0 28px 70px -18px rgba(0, 0, 0, 0.72),
+    0 4px 18px rgba(0, 0, 0, 0.28),
+    inset 0 0 40px rgba(199, 147, 77, 0.07);
+}
+
+/* Real Polaroid print surface */
+.polaroid-frame {
+  background: #fffdf8;
+  box-shadow:
+    0 14px 30px -10px rgba(24, 16, 20, 0.28),
+    0 2px 6px rgba(24, 16, 20, 0.1);
+}
+
+/* Translucent masking tape */
+.washi-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(229, 205, 164, 0.65) 0%,
+    rgba(241, 223, 189, 0.78) 50%,
+    rgba(229, 205, 164, 0.65) 100%
+  );
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+/* 3D Envelope helpers */
+.envelope-perspective {
+  perspective: 1200px;
+}
+
+.envelope-flap {
+  transform-origin: top center;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.envelope-flap-open {
+  transform: rotateX(180deg);
+}
+
+.envelope-letter-peek {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+}
+
+@keyframes fadeInGentle {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-letter-in {
+  animation: fadeInGentle 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .envelope-flap,
+  .envelope-letter-peek,
+  .animate-letter-in {
+    transition: none !important;
+    animation: none !important;
+  }
+}
